@@ -3,8 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "wrangler dev",
-    "deploy": "wrangler deploy",
+    "dev": "cf dev",
+    "build": "cf build",
+    "deploy": "cf deploy",
     "register": "bun run src/register.ts"
   },
   "dependencies": {
@@ -14,7 +15,8 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20241218.0",
+    "cf": "^1.0.0-rc.7",
     "typescript": "^5.7.2",
-    "wrangler": "4"
+    "wrangler": "^4.170.0"
   }
 }

@@ -41,5 +41,6 @@ if [ "$json" = "[]" ]; then
   exit 1
 fi
 
-bunx wrangler kv key put --remote --binding EMAIL_KV "forwarding_list" "$json"
+# EMAIL_KV namespace (see cloudflare.config.ts)
+bunx cf kv keys put forwarding_list --namespace-id f0acefa95dfc4640ac499f9df4572ceb --body "$json"
 echo "Updated forwarding_list: $json"
