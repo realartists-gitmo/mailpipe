@@ -1,6 +1,6 @@
 import { describe, it, expect } from "bun:test";
 import PostalMime from "postal-mime";
-import { formatAddresses } from "../src/index.js";
+import { formatAddresses } from "../src/discord.js";
 
 const EML_WITH_CC = `From: Alice <alice@example.com>
 To: Bob <bob@example.com>, carol@example.com
