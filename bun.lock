@@ -6,6 +6,7 @@
       "name": "mailpipe",
       "dependencies": {
         "discord-hono": "^0.20.3",
+        "effect": "^4.2.0",
         "email-validator": "^2.0.4",
         "postal-mime": "^2.4.1",
       },
@@ -207,6 +208,8 @@
     "dotenv": ["dotenv@16.3.1", "", {}, "sha512-IPzF4w4/Rd94bA9imS68tZBaYyBWSCE47V1RGuMrB94iyTOIEwRmVL2x/4An+6mETpLrKJ5hQkB8W4kFAadeIQ=="],
 
     "dunder-proto": ["dunder-proto@1.0.1", "", { "dependencies": { "call-bind-apply-helpers": "^1.0.1", "es-errors": "^1.3.0", "gopd": "^1.2.0" } }, "sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A=="],
+
+    "effect": ["effect@4.2.0", "", {}, "sha512-F5lnrhVrAME4UWzeguo4Wi7PEKzWB9hLWa23FU1ZN5j3mY0EgJkLw0Oi+7Xu06IS+ek6Lyhop1lT3mN0+f6yvQ=="],
 
     "email-validator": ["email-validator@2.0.4", "", {}, "sha512-gYCwo7kh5S3IDyZPLZf6hSS0MnZT8QmJFqYvbqlDZSbwdZlY6QZWxJ4i/6UhITOJ4XzyI647Bm2MXKCLqnJ4nQ=="],
 

@@ -1,4 +1,4 @@
-import { bindings, defineConfig } from "cf/config";
+import { bindings, defineConfig, exports } from "cf/config";
 
 export default defineConfig({
 	worker: {
@@ -27,9 +27,13 @@ export default defineConfig({
 			EMAIL_KV: bindings.kv({
 				id: "f0acefa95dfc4640ac499f9df4572ceb",
 			}),
+			MAILPIPE: bindings.durableObject({ worker: "mailpipe", exportName: "Mailpipe" }),
 			DISCORD_BOT_TOKEN: bindings.secret(),
 			DISCORD_APP_ID: bindings.secret(),
 			DISCORD_PUBLIC_KEY: bindings.secret(),
+		},
+		exports: {
+			Mailpipe: exports.durableObject({ storage: "sqlite" }),
 		},
 	},
 });
